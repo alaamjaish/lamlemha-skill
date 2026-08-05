@@ -23,15 +23,15 @@ Copy the `lamlemha/` folder into your skills directory.
 **Personal (available in every project):**
 
 ```bash
-git clone https://github.com/alaamjaish/lamlemha.git
-cp -r lamlemha/lamlemha ~/.claude/skills/
+git clone https://github.com/alaamjaish/lamlemha-skill.git
+cp -r lamlemha-skill/lamlemha ~/.claude/skills/
 ```
 
 **Project-only (checked into one repo, shared with your team):**
 
 ```bash
-git clone https://github.com/alaamjaish/lamlemha.git
-cp -r lamlemha/lamlemha /path/to/your-project/.claude/skills/
+git clone https://github.com/alaamjaish/lamlemha-skill.git
+cp -r lamlemha-skill/lamlemha /path/to/your-project/.claude/skills/
 ```
 
 The final layout must be:
